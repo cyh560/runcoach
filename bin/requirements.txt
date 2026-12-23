@@ -1,0 +1,10 @@
+# -*- coding: utf-8 -*-
+# 运行时依赖。装法：setup.bat（自动找解释器）或 python env_setup.py --install
+# 新增三方包请同时更新这里 —— env_setup.py 只按这份清单判断"环境是否就绪"。
+requests>=2.28
+PyYAML>=6.0          # profile.yaml
+pyperclip>=1.8       # Prompt 写入剪贴板
+playwright>=1.40     # auth.py 自动登录（账号密码 -> cookie）
+# 首次登录还要下浏览器内核（约 150 MB）：python -m playwright install chromium
+# setup.bat --with-browser / env_setup.py --install 会自动做这一步
+# 开发期截图工具 gui/_shot.py 另需 Pillow（不装也能跑主流程）

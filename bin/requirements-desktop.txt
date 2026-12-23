@@ -1,0 +1,6 @@
+-r requirements.txt
+PySide6-Essentials>=6.10
+pywin32>=311; sys_platform == "win32"
+Pillow>=12
+pypdf>=6
+fonttools>=4

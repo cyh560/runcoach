@@ -8,9 +8,9 @@
 
 ## 下载
 
-**[个人跑步教练-Windows-x64.zip](个人跑步教练-Windows-x64.zip)**（约 2.5 MB）
+本仓库直接包含解压后的全部文件：点击页面右上角绿色 **Code → Download ZIP**（[直接下载](https://github.com/cyh560/runcoach/archive/refs/heads/main.zip)），解压得到 `runcoach-main` 文件夹后双击 `个人跑步教练.exe`；也可以 `git clone https://github.com/cyh560/runcoach.git`。
 
-完整解压到可写目录后双击 `个人跑步教练.exe`，按新手指引选择 Python 3.11+ 解释器，并配置自己的 Garmin 中国区账号与模型密钥（密钥只存本机）。暂不配置 AI 时可只生成提示词。
+首次启动按新手指引选择 Python 3.11+ 解释器，并配置自己的 Garmin 中国区账号与模型密钥（密钥只存本机）。暂不配置 AI 时可只生成提示词。
 
 ## 主要功能
 
